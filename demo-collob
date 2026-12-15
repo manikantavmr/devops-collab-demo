@@ -1,0 +1,13 @@
+In this file I created new repository then cloned into my local git then created a readmefile and demo-collob file then moved to working, stagging, and finally moved to github repository.
+I used commands are :
+git clone 
+cd devops-collob-demo
+git remote add URL
+git remote -v
+git push origin main
+touch created README.md and demo-collob files
+Added the information into the demo-collob file
+When I tried to push the code to github repository error got use upstream then I used command git push origin main.
+Finally, I pushed my local repository to github under devops-collab-demo repository
+
+
